@@ -10,9 +10,6 @@
 </p>
 <h3 align="center">Second year CS student based in Malaysia.</h3>
 
-<p align="center">Been working on some IoT stuff for the past year but lowkey got bored of that.  </p>
-<p align="center">Currently learning data analytics, contribution activity at an all time low besides school assignments...</p>
-
 
 <h1 align="center">Connect w me</a>!</h1>
 <p align="center">
