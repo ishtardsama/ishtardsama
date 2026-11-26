@@ -1,5 +1,4 @@
 <p align="center">
-  <a href="junzac.com">
     <img src="./kyubey.gif" height="100" alt="Kyubey" />
   </a>
 </p>
